@@ -6,7 +6,7 @@ These experimental patches make reading PDF books on e-readers with KOReader eas
 
 Without the patches, reflowed text may be cut at arbitrary screen boundaries. Lines may get duplicated on the next screen.
 
-Both patches aim to display complete lines without cuts, avoid unnecessary overlap, and provide a 2 mm margin above and below the text. Works best for Text-based PDFs.
+Both patches aim to display complete lines without cuts, avoid unnecessary overlap, and provide a 2 mm margin above and below the text. Works best for Text-based PDFs and good quality scan PDFs.
 
 | Patch | Reading mode | Behaviour |
 | --- | --- | --- |
