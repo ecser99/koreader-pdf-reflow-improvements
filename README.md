@@ -15,44 +15,20 @@ Both patches aim to display complete lines, avoid unnecessary overlap, and provi
 
 The two patches can be installed and enabled at the same time. Only the patch for the selected reading mode is used\\
 
-## 
 
-## 
 
-## 
+### Sreenshots Before the paches:
+First line cut, last lines duplicated on the next screen: 
 
-## 
+Reader_timemach.pdf_p15_1 BEFORE.png \
+Reader_timemach.pdf_p15_2 BEFORE.png
 
-## 
+### Sreenshots After the patches:  
+First line clean, no duplicates:
 
-## 
+Reader_timemach.pdf_p15_1 AFTER.png \
+Reader_timemach.pdf_p15_2 AFTER.png
 
-## 
-
-## 
-
-## 
-
-## 
-
-Before the paches:\
-First line cut, last lines duuplicated on the next screen: \
-\
- ![](image.png)
-
-## After the patches:  
-
-## 
-
-## 
-
-## 
-
-## 
-
-## 
-
-## 
 
 ## Installation
 
