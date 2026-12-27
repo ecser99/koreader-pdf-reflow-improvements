@@ -59,8 +59,13 @@ Save the file and restart KOReader.
 
 
 ## Testing and limitations
-
+- The patches detect whitespace between text lines and use it to create clean screen breaks, avoiding sliced and duplicated lines wherever possible.
+- patches are designed to be device-independent
 - Target device: Kobo Libra H2O, KOReader 2026.07.2. (tested)
+- Works only with Reflow enabled.
+- Best results with text-based PDFs and good-quality scans.
+- Images, diagrams and noisy scans may prevent detection of clean line breaks. In such cases, some overlap or sliced lines may remain.
+- Rotated PDF pages and certain non-standard reading modes are not supported.
 
 ## Others
 
