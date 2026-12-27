@@ -3,6 +3,7 @@
 These experimental patches make reading PDF books on e-readers with KOReader easier when **Reflow** is enabled. They aim to prevent text lines from being cut in half at the top or bottom of the screen and reduce or eliminate duplicated lines when turning pages.
 
 ## What the patches do
+The patches detect whitespace between text lines and use it to create clean screen breaks, avoiding sliced and duplicated lines wherever possible.
 
 Without the patches, reflowed text may be cut at arbitrary screen boundaries. Lines may get duplicated on the next screen.
 
@@ -55,11 +56,6 @@ local BOTTOM_MARGIN_MM = 2
 ```
 
 Save the file and restart KOReader.
-
-
-
-## Working principle 
-- The patches detect whitespace between text lines and use it to create clean screen breaks, avoiding sliced and duplicated lines wherever possible.
   
 ## Testing and limitations
 - patches are designed to be device-independent
