@@ -45,7 +45,7 @@ To enable or disable a patch, go to **Tools → More tools → Patch Management 
 
 Alternatively, append `.disabled` to the Lua filename to disable the patch, or remove that suffix to enable it. Restart KOReader after changing the filename.
 
-### Adjust the margins
+### Adjust the margins (optional)
 
 Near the beginning of each Lua patch, change these two values (in millimetres):
 
@@ -58,8 +58,10 @@ Save the file and restart KOReader.
 
 
 
-## Testing and limitations
+## Working principle 
 - The patches detect whitespace between text lines and use it to create clean screen breaks, avoiding sliced and duplicated lines wherever possible.
+  
+## Testing and limitations
 - patches are designed to be device-independent
 - Target device: Kobo Libra H2O, KOReader 2026.07.2. (tested)
 - Works only with Reflow enabled.
