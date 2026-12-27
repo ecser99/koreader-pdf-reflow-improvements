@@ -17,18 +17,21 @@ The two patches can be installed and enabled at the same time. Only the patch fo
 
 
 
-### Sreenshots Before the paches:
-First line cut, last lines duplicated on the next screen: 
+### Screenshots Before the Patches
 
-Reader_timemach.pdf_p15_1 BEFORE.png \
-Reader_timemach.pdf_p15_2 BEFORE.png
+First line cut, last line duplicated on the next screen. Red highlights the sliced line; yellow highlights the duplicated line.
 
-### Sreenshots After the patches:  
-First line clean, no duplicates:
+<p align="left">
+  <img src="before.png" width="772" alt="Before the patches: sliced and duplicated lines" />
+</p>
 
-Reader_timemach.pdf_p15_1 AFTER.png \
-Reader_timemach.pdf_p15_2 AFTER.png
+### Screenshots After the Patches
 
+First line clean, no duplicated lines.
+
+<p align="left">
+  <img src="after.png" width="772" alt="After the patches: clean screen transitions without duplicated lines" />
+</p>
 
 ## Installation
 
